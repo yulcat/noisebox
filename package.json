@@ -1,0 +1,14 @@
+{
+  "name": "noisebox",
+  "version": "1.0.0",
+  "description": "Procedural ambient sound mixer — all sounds synthesized with Web Audio API",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "author": "Sebastian the Hamster Butler 🐹",
+  "license": "MIT"
+}
